@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ব্লগ | চিলড্রেনস হোপ</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg-main: #f8fafc;
+            --bg-dark: #0f172a;
+            --accent: #0d9488;
+            --accent-hover: #0f766e;
+            --text-main: #1e293b;
+        }
+        body {
+            font-family: 'Poppins', 'Hind Siliguri', sans-serif;
+            background-color: var(--bg-main);
+            color: var(--text-main);
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        .blog-navbar {
+            background-color: rgba(15, 23, 42, 0.94);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(45, 212, 191, 0.25);
+            padding-top: 0.7rem;
+            padding-bottom: 0.7rem;
+        }
+        .blog-navbar .navbar-brand {
+            color: #f8fafc;
+            font-size: 1.15rem;
+            letter-spacing: 0.4px;
+        }
+        .blog-badge {
+            font-size: 0.72rem;
+            font-weight: 600;
+            color: #5eead4;
+            background-color: rgba(13, 148, 136, 0.2);
+            border: 1px solid rgba(45, 212, 191, 0.45);
+            padding: 2px 9px;
+            border-radius: 50px;
+        }
+        .blog-navbar .nav-link {
+            color: #cbd5e1;
+            font-weight: 500;
+            padding: 0.42rem 0.95rem !important;
+            border-radius: 50px;
+            transition: all 0.22s ease;
+        }
+        .blog-navbar .nav-link:hover {
+            color: #ffffff;
+            background-color: rgba(255, 255, 255, 0.08);
+        }
+        .blog-navbar .nav-link.active {
+            color: #0f172a;
+            background-color: #2dd4bf;
+            font-weight: 600;
+        }
+        .page-header {
+            background: linear-gradient(135deg, #0f172a 0%, #134e4a 100%);
+            color: #f8fafc;
+            padding: 120px 0 60px;
+        }
+        .section-padding {
+            padding: 72px 0;
+            flex: 1;
+        }
+        .section-title::after {
+            content: "";
+            display: block;
+            width: 60px;
+            height: 4px;
+            background-color: var(--accent);
+            margin: 10px auto 0;
+            border-radius: 2px;
+        }
+        .blog-card {
+            background-color: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 14px;
+            overflow: hidden;
+            height: 100%;
+            transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+        }
+        .blog-card:hover {
+            transform: translateY(-4px);
+            border-color: var(--accent);
+            box-shadow: 0 14px 28px rgba(15, 23, 42, 0.08);
+        }
+        .blog-card-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            object-position: center;
+            display: block;
+            background-color: #e2e8f0;
+        }
+        .blog-tag {
+            display: inline-block;
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: #0f766e;
+            background-color: rgba(13, 148, 136, 0.12);
+            padding: 4px 10px;
+            border-radius: 50px;
+            margin-bottom: 10px;
+        }
+        .blog-meta {
+            font-size: 0.82rem;
+            color: #64748b;
+        }
+        .btn-read-more {
+            background-color: var(--accent);
+            color: #ffffff;
+            border: none;
+            font-size: 0.88rem;
+            font-weight: 500;
+            padding: 7px 14px;
+            border-radius: 7px;
+            transition: background-color 0.2s ease;
+        }
+        .btn-read-more:hover {
+            background-color: var(--accent-hover);
+            color: #ffffff;
+        }
+        .note-box {
+            background-color: #ffffff;
+            border: 1px dashed #cbd5e1;
+            border-radius: 12px;
+        }
+        .footer-section {
+            background-color: var(--bg-dark);
+            color: #e2e8f0;
+        }
+        .social-links a {
+            font-size: 1.5rem;
+            margin: 0 10px;
+            color: #99f6e4;
+            transition: color 0.3s, transform 0.3s;
+            display: inline-block;
+        }
+        .social-links a:hover {
+            color: #ffffff;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ইউনিক নেভিগেশন বার -->
+    <nav class="navbar navbar-expand-lg navbar-dark blog-navbar fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="index.html">
+                <img src="images/chlogo.jpg" width="32" height="32" alt="লোগো" class="rounded-circle object-fit-cover">
+                <span>চিলড্রেনস হোপ</span>
+                <span class="blog-badge d-none d-sm-inline-block">ব্লগ</span>
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+                    <li class="nav-item"><a class="nav-link" href="index.html">হোম</a></li>
+                    <li class="nav-item"><a class="nav-link" href="portfolio.html">পোর্টফোলিও</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="blog.html">ব্লগ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">যোগাযোগ</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- পেজ হেডার -->
+    <header class="page-header text-center">
+        <div class="container">
+            <h1 class="display-5 fw-bold">আমাদের ব্লগ ও মাঠপর্যায়ের গল্প</h1>
+            <p class="lead text-light mb-0">শিক্ষা, স্বাস্থ্যসেবা এবং অন্তর্ভুক্তিমূলক কার্যক্রমের তথ্য ও অভিজ্ঞতা</p>
+        </div>
+    </header>
+
+    <!-- ব্লগ পোস্ট সেকশন -->
+    <section class="section-padding">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5 section-title">সাম্প্রতিক আলোচনা ও আপডেট</h2>
+
+            <div class="row g-4">
+                <!-- পোস্ট ১: শিক্ষা -->
+                <div class="col-md-4">
+                    <article class="blog-card d-flex flex-column">
+                        <img src="images/blog-edu.jpeg" class="blog-card-img" alt="শিক্ষা ও শেখার কার্যক্রম">
+                        <div class="p-4 flex-grow-1 d-flex flex-column">
+                            <div>
+                                <span class="blog-tag"><i class="bi bi-book me-1"></i>শিক্ষা</span>
+                                <div class="blog-meta mb-2"><i class="bi bi-calendar3 me-1"></i>শিশু ও যুব শিক্ষা</div>
+                                <h4 class="fw-bold text-dark fs-5 mb-2">প্রাথমিক শিক্ষার ধারাবাহিকতা কেন জরুরি?</h4>
+                                <p class="text-muted small mb-4" style="line-height: 1.65;">
+                                    ঢাকার সুবিধাবঞ্চিত এলাকার অনেক শিশু আর্থিক বা পারিবারিক কারণে মাঝপথে পড়াশোনা ছাড়ে। নিয়মিত সহায়তা ও শেখার পরিবেশ কীভাবে তাদের এগিয়ে রাখতে পারে তা নিয়ে সংক্ষিপ্ত আলোচনা।
+                                </p>
+                            </div>
+                            <div class="mt-auto">
+                                <button type="button" class="btn btn-read-more" data-bs-toggle="modal" data-bs-target="#postModal1">
+                                    বিস্তারিত পড়ুন <i class="bi bi-arrow-right ms-1"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- পোস্ট ২: স্বাস্থ্যসেবা -->
+                <div class="col-md-4">
+                    <article class="blog-card d-flex flex-column">
+                        <img src="images/blog-health.jpeg" class="blog-card-img" alt="স্বাস্থ্যসেবা ও সচেতনতা">
+                        <div class="p-4 flex-grow-1 d-flex flex-column">
+                            <div>
+                                <span class="blog-tag"><i class="bi bi-heart-pulse me-1"></i>স্বাস্থ্যসেবা</span>
+                                <div class="blog-meta mb-2"><i class="bi bi-calendar3 me-1"></i>কমিউনিটি স্বাস্থ্য</div>
+                                <h4 class="fw-bold text-dark fs-5 mb-2">শিশুদের প্রাথমিক স্বাস্থ্য ও সচেতনতা</h4>
+                                <p class="text-muted small mb-4" style="line-height: 1.65;">
+                                    সময়মতো স্বাস্থ্য পরীক্ষা, পুষ্টি এবং পরিচ্ছন্নতা সম্পর্কে সচেতনতা শিশুদের সুস্থ বেড়ে ওঠার ভিত্তি তৈরি করে। কমিউনিটি পর্যায়ে প্রতিরোধমূলক উদ্যোগের গুরুত্ব তুলে ধরা হয়েছে।
+                                </p>
+                            </div>
+                            <div class="mt-auto">
+                                <button type="button" class="btn btn-read-more" data-bs-toggle="modal" data-bs-target="#postModal2">
+                                    বিস্তারিত পড়ুন <i class="bi bi-arrow-right ms-1"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- পোস্ট ৩: অন্তর্ভুক্তি -->
+                <div class="col-md-4">
+                    <article class="blog-card d-flex flex-column">
+                        <img src="images/blog-disability.jpeg" class="blog-card-img" alt="অন্তর্ভুক্তি ও প্রতিবন্ধী সহায়তা">
+                        <div class="p-4 flex-grow-1 d-flex flex-column">
+                            <div>
+                                <span class="blog-tag"><i class="bi bi-universal-access me-1"></i>অন্তর্ভুক্তি</span>
+                                <div class="blog-meta mb-2"><i class="bi bi-calendar3 me-1"></i>প্রতিবন্ধী সহায়তা</div>
+                                <h4 class="fw-bold text-dark fs-5 mb-2">সবার জন্য সমান সুযোগ ও মর্যাদা</h4>
+                                <p class="text-muted small mb-4" style="line-height: 1.65;">
+                                    প্রতিবন্ধী শিশু ও মানুষদের সম্ভাবনা বিকাশে সহায়ক সামগ্রী, দক্ষতা প্রশিক্ষণ এবং সামাজিক অন্তর্ভুক্তি কীভাবে একটি আরও মানবিক ও সহানুভূতিশীল সমাজ গড়ে তোলে তার রূপরেখা।
+                                </p>
+                            </div>
+                            <div class="mt-auto">
+                                <button type="button" class="btn btn-read-more" data-bs-toggle="modal" data-bs-target="#postModal3">
+                                    বিস্তারিত পড়ুন <i class="bi bi-arrow-right ms-1"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <!-- অতিরিক্ত তথ্য নোট -->
+            <div class="note-box p-4 mt-5 text-center">
+                <p class="mb-2 fw-semibold text-dark"><i class="bi bi-info-circle me-1" style="color: var(--accent);"></i>নতুন লেখা ও ফিল্ড রিপোর্ট নিয়মিত যুক্ত করা হচ্ছে</p>
+                <p class="text-muted small mb-3">আমাদের কার্যক্রম সম্পর্কে আরও জানতে পোর্টফোলিও দেখুন অথবা সরাসরি যোগাযোগ করুন।</p>
+                <div class="d-flex justify-content-center flex-wrap gap-2">
+                    <a href="portfolio.html" class="btn btn-sm btn-outline-dark px-3">পোর্টফোলিও দেখুন</a>
+                    <a href="contact.html" class="btn btn-sm btn-read-more px-3">যোগাযোগ করুন</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal 1: শিক্ষা -->
+    <div class="modal fade" id="postModal1" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 shadow">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold">প্রাথমিক শিক্ষার ধারাবাহিকতা কেন জরুরি?</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="বন্ধ করুন"></button>
+                </div>
+                <div class="modal-body text-muted" style="line-height: 1.7;">
+                    শিক্ষা কেবল বইয়ের পাতায় সীমাবদ্ধ নয়; এটি একটি শিশুর আত্মবিশ্বাস ও ভবিষ্যতের ভিত্তি গড়ে দেয়। শেখার উপকরণ, নিয়মিত মেন্টরশিপ এবং নিরাপদ পরিবেশ পেলে শিশুরা পড়াশোনায় মনোযোগী হয়ে ওঠে এবং সামনে এগিয়ে যাওয়ার সুযোগ পায়।
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">বন্ধ করুন</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 2: স্বাস্থ্যসেবা -->
+    <div class="modal fade" id="postModal2" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 shadow">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold">শিশুদের প্রাথমিক স্বাস্থ্য ও সচেতনতা</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="বন্ধ করুন"></button>
+                </div>
+                <div class="modal-body text-muted" style="line-height: 1.7;">
+                    নিয়মিত স্বাস্থ্য পরীক্ষা, পুষ্টিকর খাবার এবং পরিচ্ছন্নতা বিষয়ে পরিবার ও শিশুদের সচেতন করা গেলে অনেক সাধারণ রোগ শুরুতেই প্রতিরোধ করা সম্ভব হয়। সুস্থ শরীর নিয়েই একটি শিশু পড়াশোনা ও খেলাধুলায় পূর্ণ অংশগ্রহণ করতে পারে।
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">বন্ধ করুন</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 3: অন্তর্ভুক্তি -->
+    <div class="modal fade" id="postModal3" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 shadow">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold">সবার জন্য সমান সুযোগ ও মর্যাদা</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="বন্ধ করুন"></button>
+                </div>
+                <div class="modal-body text-muted" style="line-height: 1.7;">
+                    প্রতিবন্ধী শিশু ও মানুষদের সম্ভাবনা বিকাশে সহায়ক সামগ্রী, দক্ষতা প্রশিক্ষণ এবং সম্মানজনক পরিবেশ অত্যন্ত গুরুত্বপূর্ণ। অন্তর্ভুক্তিমূলক দৃষ্টিভঙ্গি সমাজের প্রতিটি মানুষকে সমান মর্যাদায় এগিয়ে চলার পথ তৈরি করে।
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">বন্ধ করুন</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ফুটার -->
+    <footer class="footer-section text-center py-4">
+        <div class="container">
+            <div class="social-links mb-3">
+                <a href="#"><i class="bi bi-facebook"></i></a>
+                <a href="#"><i class="bi bi-github"></i></a>
+                <a href="#"><i class="bi bi-linkedin"></i></a>
+            </div>
+            <p class="mb-2"><a href="index.html" class="text-decoration-none" style="color: #99f6e4;">হোম পেজে ফিরে যান</a></p>
+            <p class="mb-0">&copy; ২০২৬ চিলড্রেনস হোপ।</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
