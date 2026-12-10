@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Children's Hope journal</title>
+  <!-- Google Fonts for clean typography -->
+  <link href="https://googleapis.com" rel="stylesheet">
+  
+  <style>
+    /* Basic Reset & Dark Theme Variables */
+    :root {
+      --bg-color: #0f172a;
+      --card-bg: #1e293b;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-hover: #0284c7;
+      --border-color: #334155;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', 'Hind Siliguri', sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+
+    /* Header Section */
+    header {
+      background-color: rgba(15, 23, 42, 0.95);
+      border-bottom: 1px solid var(--border-color);
+      padding: 2rem 1rem;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(8px);
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      color: var(--accent);
+      margin-bottom: 0.3rem;
+    }
+
+    header p {
+      color: var(--text-muted);
+      font-size: 1rem;
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 1200px;
+      margin: 3rem auto;
+      padding: 0 1.5rem;
+    }
+
+    /* Blog Grid Layout */
+    .blog-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 2rem;
+    }
+
+    /* Journal Card Design */
+    .journal-card {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .journal-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.4);
+      border-color: var(--accent);
+    }
+
+    .card-img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      background-color: #334155;
+    }
+
+    .card-content {
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 0.8rem;
+    }
+
+    .tag {
+      background-color: rgba(56, 189, 248, 0.15);
+      color: var(--accent);
+      padding: 0.2rem 0.7rem;
+      border-radius: 20px;
+      font-weight: 600;
+      font-size: 0.75rem;
+    }
+
+    .journal-title {
+      font-size: 1.3rem;
+      margin-bottom: 0.8rem;
+      color: var(--text-main);
+      line-height: 1.4;
+    }
+
+    .journal-excerpt {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      margin-bottom: 1.5rem;
+      flex-grow: 1;
+    }
+
+    .read-more {
+      display: inline-block;
+      text-decoration: none;
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: color 0.2s;
+    }
+
+    .read-more:hover {
+      color: var(--accent-hover);
+      text-decoration: underline;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 2rem;
+      border-top: 1px solid var(--border-color);
+      color: var(--text-muted);
+      margin-top: 4rem;
+      font-size: 0.9rem;
+    }
+
+    /* Responsive Adjustments */
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.8rem;
+      }
+      .container {
+        margin: 2rem auto;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Ch Journal</h1>
+    <p></p>
+  </header>
+
+  <!-- Blog Section -->
+  <main class="container">
+    <div class="blog-grid">
+
+ 
+      <!-- Journal 2 -->
+      <article class="journal-card">
+        <img src="images/parvin.jpg" alt="Beach view" class="card-img">
+        <div class="card-content">
+          <div class="meta">
+            
+          </div>
+          <h2 class="journal-title"> Rehana Parvin</h2>
+          <p class="journal-excerpt">A recipient of the Children’s Hope Scholarship programme since the age of 12, Rehana’s passion for learning has earned her a spot in a private university in Bangladesh. With the continued support of Children’s Hope, Rehana is completing her Masters in English Literature with the goal of one day becoming an English teacher.</p>
+          
+        </div>
+      </article>
+
+      <!-- Journal 3 -->
+      <article class="journal-card">
+        <img src="images/imgi_39_.webp" alt="Laptop and coffee" class="card-img">
+        <div class="card-content">
+          <div class="meta">
+            <span class="tag"> </span>
+           
+          </div>
+          <h2 class="journal-title">Shahadat Hossain </h2>
+          <p class="journal-excerpt">No child should have to choose between an education and putting food on the table. Children’s Hope helped to lift that burden off Shahadat’s shoulders. </p>
+        </div>
+      </article>
+
+      
+
+      
+
+      
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 My Personal Journal. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
